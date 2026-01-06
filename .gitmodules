@@ -1,0 +1,3 @@
+[submodule "source/server"]
+	path = source/server
+	url = https://github.com/rizzie81/detectiveWorld.git
